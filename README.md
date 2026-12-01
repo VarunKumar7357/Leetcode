@@ -25,6 +25,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0881-boats-to-save-people](https://github.com/VarunKumar7357/Leetcode/tree/master/0881-boats-to-save-people) |
 | [0918-maximum-sum-circular-subarray](https://github.com/VarunKumar7357/Leetcode/tree/master/0918-maximum-sum-circular-subarray) |
 | [0986-interval-list-intersections](https://github.com/VarunKumar7357/Leetcode/tree/master/0986-interval-list-intersections) |
+| [0996-number-of-squareful-arrays](https://github.com/VarunKumar7357/Leetcode/tree/master/0996-number-of-squareful-arrays) |
 | [1004-max-consecutive-ones-iii](https://github.com/VarunKumar7357/Leetcode/tree/master/1004-max-consecutive-ones-iii) |
 | [1186-maximum-subarray-sum-with-one-deletion](https://github.com/VarunKumar7357/Leetcode/tree/master/1186-maximum-subarray-sum-with-one-deletion) |
 | [1749-maximum-absolute-sum-of-any-subarray](https://github.com/VarunKumar7357/Leetcode/tree/master/1749-maximum-absolute-sum-of-any-subarray) |
@@ -115,6 +116,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0567-permutation-in-string](https://github.com/VarunKumar7357/Leetcode/tree/master/0567-permutation-in-string) |
 | [0767-reorganize-string](https://github.com/VarunKumar7357/Leetcode/tree/master/0767-reorganize-string) |
 | [0791-custom-sort-string](https://github.com/VarunKumar7357/Leetcode/tree/master/0791-custom-sort-string) |
+| [0996-number-of-squareful-arrays](https://github.com/VarunKumar7357/Leetcode/tree/master/0996-number-of-squareful-arrays) |
 | [1079-letter-tile-possibilities](https://github.com/VarunKumar7357/Leetcode/tree/master/1079-letter-tile-possibilities) |
 | [1171-remove-zero-sum-consecutive-nodes-from-linked-list](https://github.com/VarunKumar7357/Leetcode/tree/master/1171-remove-zero-sum-consecutive-nodes-from-linked-list) |
 | [1347-minimum-number-of-steps-to-make-two-strings-anagram](https://github.com/VarunKumar7357/Leetcode/tree/master/1347-minimum-number-of-steps-to-make-two-strings-anagram) |
@@ -133,6 +135,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0445-add-two-numbers-ii](https://github.com/VarunKumar7357/Leetcode/tree/master/0445-add-two-numbers-ii) |
 | [0509-fibonacci-number](https://github.com/VarunKumar7357/Leetcode/tree/master/0509-fibonacci-number) |
 | [0523-continuous-subarray-sum](https://github.com/VarunKumar7357/Leetcode/tree/master/0523-continuous-subarray-sum) |
+| [0996-number-of-squareful-arrays](https://github.com/VarunKumar7357/Leetcode/tree/master/0996-number-of-squareful-arrays) |
 | [1863-sum-of-all-subset-xor-totals](https://github.com/VarunKumar7357/Leetcode/tree/master/1863-sum-of-all-subset-xor-totals) |
 | [2514-count-anagrams](https://github.com/VarunKumar7357/Leetcode/tree/master/2514-count-anagrams) |
 ## Pigeonhole Principle
@@ -155,6 +158,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0509-fibonacci-number](https://github.com/VarunKumar7357/Leetcode/tree/master/0509-fibonacci-number) |
 | [0526-beautiful-arrangement](https://github.com/VarunKumar7357/Leetcode/tree/master/0526-beautiful-arrangement) |
 | [0918-maximum-sum-circular-subarray](https://github.com/VarunKumar7357/Leetcode/tree/master/0918-maximum-sum-circular-subarray) |
+| [0996-number-of-squareful-arrays](https://github.com/VarunKumar7357/Leetcode/tree/master/0996-number-of-squareful-arrays) |
 | [1186-maximum-subarray-sum-with-one-deletion](https://github.com/VarunKumar7357/Leetcode/tree/master/1186-maximum-subarray-sum-with-one-deletion) |
 | [1525-number-of-good-ways-to-split-a-string](https://github.com/VarunKumar7357/Leetcode/tree/master/1525-number-of-good-ways-to-split-a-string) |
 | [1749-maximum-absolute-sum-of-any-subarray](https://github.com/VarunKumar7357/Leetcode/tree/master/1749-maximum-absolute-sum-of-any-subarray) |
@@ -282,6 +286,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0491-non-decreasing-subsequences](https://github.com/VarunKumar7357/Leetcode/tree/master/0491-non-decreasing-subsequences) |
 | [0526-beautiful-arrangement](https://github.com/VarunKumar7357/Leetcode/tree/master/0526-beautiful-arrangement) |
 | [0784-letter-case-permutation](https://github.com/VarunKumar7357/Leetcode/tree/master/0784-letter-case-permutation) |
+| [0996-number-of-squareful-arrays](https://github.com/VarunKumar7357/Leetcode/tree/master/0996-number-of-squareful-arrays) |
 | [1525-number-of-good-ways-to-split-a-string](https://github.com/VarunKumar7357/Leetcode/tree/master/1525-number-of-good-ways-to-split-a-string) |
 | [1863-sum-of-all-subset-xor-totals](https://github.com/VarunKumar7357/Leetcode/tree/master/1863-sum-of-all-subset-xor-totals) |
 | [1930-unique-length-3-palindromic-subsequences](https://github.com/VarunKumar7357/Leetcode/tree/master/1930-unique-length-3-palindromic-subsequences) |
@@ -304,6 +309,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0491-non-decreasing-subsequences](https://github.com/VarunKumar7357/Leetcode/tree/master/0491-non-decreasing-subsequences) |
 | [0526-beautiful-arrangement](https://github.com/VarunKumar7357/Leetcode/tree/master/0526-beautiful-arrangement) |
 | [0784-letter-case-permutation](https://github.com/VarunKumar7357/Leetcode/tree/master/0784-letter-case-permutation) |
+| [0996-number-of-squareful-arrays](https://github.com/VarunKumar7357/Leetcode/tree/master/0996-number-of-squareful-arrays) |
 | [1079-letter-tile-possibilities](https://github.com/VarunKumar7357/Leetcode/tree/master/1079-letter-tile-possibilities) |
 | [1863-sum-of-all-subset-xor-totals](https://github.com/VarunKumar7357/Leetcode/tree/master/1863-sum-of-all-subset-xor-totals) |
 ## Bracket Sequences
@@ -406,6 +412,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0526-beautiful-arrangement](https://github.com/VarunKumar7357/Leetcode/tree/master/0526-beautiful-arrangement) |
+| [0996-number-of-squareful-arrays](https://github.com/VarunKumar7357/Leetcode/tree/master/0996-number-of-squareful-arrays) |
 ## Algorithm X
 |  |
 | ------- |
