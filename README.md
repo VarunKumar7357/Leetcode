@@ -27,6 +27,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0526-beautiful-arrangement](https://github.com/VarunKumar7357/Leetcode/tree/master/0526-beautiful-arrangement) |
 | [0881-boats-to-save-people](https://github.com/VarunKumar7357/Leetcode/tree/master/0881-boats-to-save-people) |
 | [0918-maximum-sum-circular-subarray](https://github.com/VarunKumar7357/Leetcode/tree/master/0918-maximum-sum-circular-subarray) |
+| [0980-unique-paths-iii](https://github.com/VarunKumar7357/Leetcode/tree/master/0980-unique-paths-iii) |
 | [0986-interval-list-intersections](https://github.com/VarunKumar7357/Leetcode/tree/master/0986-interval-list-intersections) |
 | [0996-number-of-squareful-arrays](https://github.com/VarunKumar7357/Leetcode/tree/master/0996-number-of-squareful-arrays) |
 | [1004-max-consecutive-ones-iii](https://github.com/VarunKumar7357/Leetcode/tree/master/1004-max-consecutive-ones-iii) |
@@ -246,6 +247,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0212-word-search-ii](https://github.com/VarunKumar7357/Leetcode/tree/master/0212-word-search-ii) |
 | [0240-search-a-2d-matrix-ii](https://github.com/VarunKumar7357/Leetcode/tree/master/0240-search-a-2d-matrix-ii) |
 | [0304-range-sum-query-2d-immutable](https://github.com/VarunKumar7357/Leetcode/tree/master/0304-range-sum-query-2d-immutable) |
+| [0980-unique-paths-iii](https://github.com/VarunKumar7357/Leetcode/tree/master/0980-unique-paths-iii) |
 ## Stack
 |  |
 | ------- |
@@ -300,6 +302,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0491-non-decreasing-subsequences](https://github.com/VarunKumar7357/Leetcode/tree/master/0491-non-decreasing-subsequences) |
 | [0526-beautiful-arrangement](https://github.com/VarunKumar7357/Leetcode/tree/master/0526-beautiful-arrangement) |
 | [0784-letter-case-permutation](https://github.com/VarunKumar7357/Leetcode/tree/master/0784-letter-case-permutation) |
+| [0980-unique-paths-iii](https://github.com/VarunKumar7357/Leetcode/tree/master/0980-unique-paths-iii) |
 | [0996-number-of-squareful-arrays](https://github.com/VarunKumar7357/Leetcode/tree/master/0996-number-of-squareful-arrays) |
 | [1525-number-of-good-ways-to-split-a-string](https://github.com/VarunKumar7357/Leetcode/tree/master/1525-number-of-good-ways-to-split-a-string) |
 | [1863-sum-of-all-subset-xor-totals](https://github.com/VarunKumar7357/Leetcode/tree/master/1863-sum-of-all-subset-xor-totals) |
@@ -328,6 +331,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0491-non-decreasing-subsequences](https://github.com/VarunKumar7357/Leetcode/tree/master/0491-non-decreasing-subsequences) |
 | [0526-beautiful-arrangement](https://github.com/VarunKumar7357/Leetcode/tree/master/0526-beautiful-arrangement) |
 | [0784-letter-case-permutation](https://github.com/VarunKumar7357/Leetcode/tree/master/0784-letter-case-permutation) |
+| [0980-unique-paths-iii](https://github.com/VarunKumar7357/Leetcode/tree/master/0980-unique-paths-iii) |
 | [0996-number-of-squareful-arrays](https://github.com/VarunKumar7357/Leetcode/tree/master/0996-number-of-squareful-arrays) |
 | [1079-letter-tile-possibilities](https://github.com/VarunKumar7357/Leetcode/tree/master/1079-letter-tile-possibilities) |
 | [1718-construct-the-lexicographically-largest-valid-sequence](https://github.com/VarunKumar7357/Leetcode/tree/master/1718-construct-the-lexicographically-largest-valid-sequence) |
@@ -449,4 +453,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0140-word-break-ii](https://github.com/VarunKumar7357/Leetcode/tree/master/0140-word-break-ii) |
 | [0212-word-search-ii](https://github.com/VarunKumar7357/Leetcode/tree/master/0212-word-search-ii) |
+## Hamiltonian Path
+|  |
+| ------- |
+| [0980-unique-paths-iii](https://github.com/VarunKumar7357/Leetcode/tree/master/0980-unique-paths-iii) |
 <!---LeetCode Topics End-->
