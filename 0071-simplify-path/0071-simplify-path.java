@@ -1,27 +1,29 @@
 class Solution {
     public String simplifyPath(String path) {
-       Deque<String> stack= new ArrayDeque<>();
-       String[] parts= path.split("/");
+        Stack<String> st= new Stack<>();
 
-       for(String part: parts){
-        if(part.isEmpty() || part.equals(".")){
-            continue;
-        }
-        if(part.equals("..")){
-            if(!stack.isEmpty()){
-                stack.pop();
+        String[] parts= path.split("/");
+
+        for(String str:parts){
+            if(str.isEmpty() || str.equals(".")){
+                continue;
             }
-        }else{
-            stack.push(part);
+            else if(str.equals("..")){
+                if (!st.isEmpty()) {
+                    st.pop();
+                }
+            }
+            else{
+                st.push(str);
+            }
         }
 
-       }
+        StringBuilder sb= new StringBuilder();
 
-       StringBuilder sb= new StringBuilder();
+        for(String d: st){
+            sb.append("/").append(d);
+        }
 
-       while(!stack.isEmpty()){
-          sb.append("/").append(stack.removeLast());
-       }
-        return sb.length()==0? "/":sb.toString();
+        return (sb.length()==0)? "/": sb.toString();
     }
 }
