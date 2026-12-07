@@ -256,6 +256,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Design
 |  |
 | ------- |
+| [0155-min-stack](https://github.com/VarunKumar7357/Leetcode/tree/master/0155-min-stack) |
 | [0304-range-sum-query-2d-immutable](https://github.com/VarunKumar7357/Leetcode/tree/master/0304-range-sum-query-2d-immutable) |
 ## Matrix
 |  |
@@ -271,6 +272,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0071-simplify-path](https://github.com/VarunKumar7357/Leetcode/tree/master/0071-simplify-path) |
 | [0143-reorder-list](https://github.com/VarunKumar7357/Leetcode/tree/master/0143-reorder-list) |
+| [0155-min-stack](https://github.com/VarunKumar7357/Leetcode/tree/master/0155-min-stack) |
 | [0394-decode-string](https://github.com/VarunKumar7357/Leetcode/tree/master/0394-decode-string) |
 | [0445-add-two-numbers-ii](https://github.com/VarunKumar7357/Leetcode/tree/master/0445-add-two-numbers-ii) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/VarunKumar7357/Leetcode/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
