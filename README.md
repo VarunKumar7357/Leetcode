@@ -128,6 +128,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0567-permutation-in-string](https://github.com/VarunKumar7357/Leetcode/tree/master/0567-permutation-in-string) |
 | [0767-reorganize-string](https://github.com/VarunKumar7357/Leetcode/tree/master/0767-reorganize-string) |
 | [0791-custom-sort-string](https://github.com/VarunKumar7357/Leetcode/tree/master/0791-custom-sort-string) |
+| [0895-maximum-frequency-stack](https://github.com/VarunKumar7357/Leetcode/tree/master/0895-maximum-frequency-stack) |
 | [0996-number-of-squareful-arrays](https://github.com/VarunKumar7357/Leetcode/tree/master/0996-number-of-squareful-arrays) |
 | [1079-letter-tile-possibilities](https://github.com/VarunKumar7357/Leetcode/tree/master/1079-letter-tile-possibilities) |
 | [1171-remove-zero-sum-consecutive-nodes-from-linked-list](https://github.com/VarunKumar7357/Leetcode/tree/master/1171-remove-zero-sum-consecutive-nodes-from-linked-list) |
@@ -259,6 +260,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0155-min-stack](https://github.com/VarunKumar7357/Leetcode/tree/master/0155-min-stack) |
 | [0304-range-sum-query-2d-immutable](https://github.com/VarunKumar7357/Leetcode/tree/master/0304-range-sum-query-2d-immutable) |
+| [0895-maximum-frequency-stack](https://github.com/VarunKumar7357/Leetcode/tree/master/0895-maximum-frequency-stack) |
 ## Matrix
 |  |
 | ------- |
@@ -276,6 +278,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0155-min-stack](https://github.com/VarunKumar7357/Leetcode/tree/master/0155-min-stack) |
 | [0394-decode-string](https://github.com/VarunKumar7357/Leetcode/tree/master/0394-decode-string) |
 | [0445-add-two-numbers-ii](https://github.com/VarunKumar7357/Leetcode/tree/master/0445-add-two-numbers-ii) |
+| [0895-maximum-frequency-stack](https://github.com/VarunKumar7357/Leetcode/tree/master/0895-maximum-frequency-stack) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/VarunKumar7357/Leetcode/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 | [1209-remove-all-adjacent-duplicates-in-string-ii](https://github.com/VarunKumar7357/Leetcode/tree/master/1209-remove-all-adjacent-duplicates-in-string-ii) |
 | [2130-maximum-twin-sum-of-a-linked-list](https://github.com/VarunKumar7357/Leetcode/tree/master/2130-maximum-twin-sum-of-a-linked-list) |
@@ -506,4 +509,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0494-target-sum](https://github.com/VarunKumar7357/Leetcode/tree/master/0494-target-sum) |
+## Ordered Set
+|  |
+| ------- |
+| [0895-maximum-frequency-stack](https://github.com/VarunKumar7357/Leetcode/tree/master/0895-maximum-frequency-stack) |
 <!---LeetCode Topics End-->
