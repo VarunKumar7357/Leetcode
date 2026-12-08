@@ -1,9 +1,7 @@
 class RecentCounter {
     Queue<Integer> q;
-    int count;
     public RecentCounter() {
         q= new LinkedList<>();
-        count=0;
     }
     
     public int ping(int t) {
