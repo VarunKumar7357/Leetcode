@@ -40,6 +40,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1186-maximum-subarray-sum-with-one-deletion](https://github.com/VarunKumar7357/Leetcode/tree/master/1186-maximum-subarray-sum-with-one-deletion) |
 | [1254-number-of-closed-islands](https://github.com/VarunKumar7357/Leetcode/tree/master/1254-number-of-closed-islands) |
 | [1255-maximum-score-words-formed-by-letters](https://github.com/VarunKumar7357/Leetcode/tree/master/1255-maximum-score-words-formed-by-letters) |
+| [1670-design-front-middle-back-queue](https://github.com/VarunKumar7357/Leetcode/tree/master/1670-design-front-middle-back-queue) |
 | [1718-construct-the-lexicographically-largest-valid-sequence](https://github.com/VarunKumar7357/Leetcode/tree/master/1718-construct-the-lexicographically-largest-valid-sequence) |
 | [1749-maximum-absolute-sum-of-any-subarray](https://github.com/VarunKumar7357/Leetcode/tree/master/1749-maximum-absolute-sum-of-any-subarray) |
 | [1863-sum-of-all-subset-xor-totals](https://github.com/VarunKumar7357/Leetcode/tree/master/1863-sum-of-all-subset-xor-totals) |
@@ -194,6 +195,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0641-design-circular-deque](https://github.com/VarunKumar7357/Leetcode/tree/master/0641-design-circular-deque) |
 | [0918-maximum-sum-circular-subarray](https://github.com/VarunKumar7357/Leetcode/tree/master/0918-maximum-sum-circular-subarray) |
 | [0933-number-of-recent-calls](https://github.com/VarunKumar7357/Leetcode/tree/master/0933-number-of-recent-calls) |
+| [1670-design-front-middle-back-queue](https://github.com/VarunKumar7357/Leetcode/tree/master/1670-design-front-middle-back-queue) |
 ## Monotonic Queue
 |  |
 | ------- |
@@ -269,6 +271,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0641-design-circular-deque](https://github.com/VarunKumar7357/Leetcode/tree/master/0641-design-circular-deque) |
 | [0895-maximum-frequency-stack](https://github.com/VarunKumar7357/Leetcode/tree/master/0895-maximum-frequency-stack) |
 | [0933-number-of-recent-calls](https://github.com/VarunKumar7357/Leetcode/tree/master/0933-number-of-recent-calls) |
+| [1670-design-front-middle-back-queue](https://github.com/VarunKumar7357/Leetcode/tree/master/1670-design-front-middle-back-queue) |
 ## Matrix
 |  |
 | ------- |
@@ -419,6 +422,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0641-design-circular-deque](https://github.com/VarunKumar7357/Leetcode/tree/master/0641-design-circular-deque) |
 | [1171-remove-zero-sum-consecutive-nodes-from-linked-list](https://github.com/VarunKumar7357/Leetcode/tree/master/1171-remove-zero-sum-consecutive-nodes-from-linked-list) |
 | [1669-merge-in-between-linked-lists](https://github.com/VarunKumar7357/Leetcode/tree/master/1669-merge-in-between-linked-lists) |
+| [1670-design-front-middle-back-queue](https://github.com/VarunKumar7357/Leetcode/tree/master/1670-design-front-middle-back-queue) |
 | [1721-swapping-nodes-in-a-linked-list](https://github.com/VarunKumar7357/Leetcode/tree/master/1721-swapping-nodes-in-a-linked-list) |
 | [2074-reverse-nodes-in-even-length-groups](https://github.com/VarunKumar7357/Leetcode/tree/master/2074-reverse-nodes-in-even-length-groups) |
 | [2095-delete-the-middle-node-of-a-linked-list](https://github.com/VarunKumar7357/Leetcode/tree/master/2095-delete-the-middle-node-of-a-linked-list) |
@@ -478,6 +482,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0430-flatten-a-multilevel-doubly-linked-list](https://github.com/VarunKumar7357/Leetcode/tree/master/0430-flatten-a-multilevel-doubly-linked-list) |
+| [1670-design-front-middle-back-queue](https://github.com/VarunKumar7357/Leetcode/tree/master/1670-design-front-middle-back-queue) |
 ## Tree
 |  |
 | ------- |
@@ -527,4 +532,5 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0933-number-of-recent-calls](https://github.com/VarunKumar7357/Leetcode/tree/master/0933-number-of-recent-calls) |
+| [1670-design-front-middle-back-queue](https://github.com/VarunKumar7357/Leetcode/tree/master/1670-design-front-middle-back-queue) |
 <!---LeetCode Topics End-->
