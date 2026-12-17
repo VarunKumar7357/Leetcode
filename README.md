@@ -44,6 +44,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0994-rotting-oranges](https://github.com/VarunKumar7357/Leetcode/tree/master/0994-rotting-oranges) |
 | [0996-number-of-squareful-arrays](https://github.com/VarunKumar7357/Leetcode/tree/master/0996-number-of-squareful-arrays) |
 | [1004-max-consecutive-ones-iii](https://github.com/VarunKumar7357/Leetcode/tree/master/1004-max-consecutive-ones-iii) |
+| [1146-snapshot-array](https://github.com/VarunKumar7357/Leetcode/tree/master/1146-snapshot-array) |
 | [1186-maximum-subarray-sum-with-one-deletion](https://github.com/VarunKumar7357/Leetcode/tree/master/1186-maximum-subarray-sum-with-one-deletion) |
 | [1254-number-of-closed-islands](https://github.com/VarunKumar7357/Leetcode/tree/master/1254-number-of-closed-islands) |
 | [1255-maximum-score-words-formed-by-letters](https://github.com/VarunKumar7357/Leetcode/tree/master/1255-maximum-score-words-formed-by-letters) |
@@ -84,6 +85,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0240-search-a-2d-matrix-ii](https://github.com/VarunKumar7357/Leetcode/tree/master/0240-search-a-2d-matrix-ii) |
 | [0981-time-based-key-value-store](https://github.com/VarunKumar7357/Leetcode/tree/master/0981-time-based-key-value-store) |
 | [1004-max-consecutive-ones-iii](https://github.com/VarunKumar7357/Leetcode/tree/master/1004-max-consecutive-ones-iii) |
+| [1146-snapshot-array](https://github.com/VarunKumar7357/Leetcode/tree/master/1146-snapshot-array) |
 | [1208-get-equal-substrings-within-budget](https://github.com/VarunKumar7357/Leetcode/tree/master/1208-get-equal-substrings-within-budget) |
 ## Sorting
 |  |
@@ -151,6 +153,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0981-time-based-key-value-store](https://github.com/VarunKumar7357/Leetcode/tree/master/0981-time-based-key-value-store) |
 | [0996-number-of-squareful-arrays](https://github.com/VarunKumar7357/Leetcode/tree/master/0996-number-of-squareful-arrays) |
 | [1079-letter-tile-possibilities](https://github.com/VarunKumar7357/Leetcode/tree/master/1079-letter-tile-possibilities) |
+| [1146-snapshot-array](https://github.com/VarunKumar7357/Leetcode/tree/master/1146-snapshot-array) |
 | [1171-remove-zero-sum-consecutive-nodes-from-linked-list](https://github.com/VarunKumar7357/Leetcode/tree/master/1171-remove-zero-sum-consecutive-nodes-from-linked-list) |
 | [1255-maximum-score-words-formed-by-letters](https://github.com/VarunKumar7357/Leetcode/tree/master/1255-maximum-score-words-formed-by-letters) |
 | [1347-minimum-number-of-steps-to-make-two-strings-anagram](https://github.com/VarunKumar7357/Leetcode/tree/master/1347-minimum-number-of-steps-to-make-two-strings-anagram) |
@@ -310,6 +313,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0895-maximum-frequency-stack](https://github.com/VarunKumar7357/Leetcode/tree/master/0895-maximum-frequency-stack) |
 | [0933-number-of-recent-calls](https://github.com/VarunKumar7357/Leetcode/tree/master/0933-number-of-recent-calls) |
 | [0981-time-based-key-value-store](https://github.com/VarunKumar7357/Leetcode/tree/master/0981-time-based-key-value-store) |
+| [1146-snapshot-array](https://github.com/VarunKumar7357/Leetcode/tree/master/1146-snapshot-array) |
 | [1670-design-front-middle-back-queue](https://github.com/VarunKumar7357/Leetcode/tree/master/1670-design-front-middle-back-queue) |
 ## Matrix
 |  |
@@ -632,4 +636,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0380-insert-delete-getrandom-o1](https://github.com/VarunKumar7357/Leetcode/tree/master/0380-insert-delete-getrandom-o1) |
+## Persistent Data Structure
+|  |
+| ------- |
+| [1146-snapshot-array](https://github.com/VarunKumar7357/Leetcode/tree/master/1146-snapshot-array) |
 <!---LeetCode Topics End-->
