@@ -57,6 +57,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1944-number-of-visible-people-in-a-queue](https://github.com/VarunKumar7357/Leetcode/tree/master/1944-number-of-visible-people-in-a-queue) |
 | [2013-detect-squares](https://github.com/VarunKumar7357/Leetcode/tree/master/2013-detect-squares) |
 | [2273-find-resultant-array-after-removing-anagrams](https://github.com/VarunKumar7357/Leetcode/tree/master/2273-find-resultant-array-after-removing-anagrams) |
+| [2352-equal-row-and-column-pairs](https://github.com/VarunKumar7357/Leetcode/tree/master/2352-equal-row-and-column-pairs) |
 ## Two Pointers
 |  |
 | ------- |
@@ -166,6 +167,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2013-detect-squares](https://github.com/VarunKumar7357/Leetcode/tree/master/2013-detect-squares) |
 | [2186-minimum-number-of-steps-to-make-two-strings-anagram-ii](https://github.com/VarunKumar7357/Leetcode/tree/master/2186-minimum-number-of-steps-to-make-two-strings-anagram-ii) |
 | [2273-find-resultant-array-after-removing-anagrams](https://github.com/VarunKumar7357/Leetcode/tree/master/2273-find-resultant-array-after-removing-anagrams) |
+| [2352-equal-row-and-column-pairs](https://github.com/VarunKumar7357/Leetcode/tree/master/2352-equal-row-and-column-pairs) |
 | [2514-count-anagrams](https://github.com/VarunKumar7357/Leetcode/tree/master/2514-count-anagrams) |
 ## Math
 |  |
@@ -332,6 +334,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0980-unique-paths-iii](https://github.com/VarunKumar7357/Leetcode/tree/master/0980-unique-paths-iii) |
 | [0994-rotting-oranges](https://github.com/VarunKumar7357/Leetcode/tree/master/0994-rotting-oranges) |
 | [1254-number-of-closed-islands](https://github.com/VarunKumar7357/Leetcode/tree/master/1254-number-of-closed-islands) |
+| [2352-equal-row-and-column-pairs](https://github.com/VarunKumar7357/Leetcode/tree/master/2352-equal-row-and-column-pairs) |
 ## Stack
 |  |
 | ------- |
@@ -564,6 +567,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0950-reveal-cards-in-increasing-order](https://github.com/VarunKumar7357/Leetcode/tree/master/0950-reveal-cards-in-increasing-order) |
 | [1823-find-the-winner-of-the-circular-game](https://github.com/VarunKumar7357/Leetcode/tree/master/1823-find-the-winner-of-the-circular-game) |
 | [2181-merge-nodes-in-between-zeros](https://github.com/VarunKumar7357/Leetcode/tree/master/2181-merge-nodes-in-between-zeros) |
+| [2352-equal-row-and-column-pairs](https://github.com/VarunKumar7357/Leetcode/tree/master/2352-equal-row-and-column-pairs) |
 ## Depth-First Search
 |  |
 | ------- |
