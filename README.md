@@ -136,6 +136,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Sliding Window
 |  |
 | ------- |
+| [0187-repeated-dna-sequences](https://github.com/VarunKumar7357/Leetcode/tree/master/0187-repeated-dna-sequences) |
 | [0209-minimum-size-subarray-sum](https://github.com/VarunKumar7357/Leetcode/tree/master/0209-minimum-size-subarray-sum) |
 | [0219-contains-duplicate-ii](https://github.com/VarunKumar7357/Leetcode/tree/master/0219-contains-duplicate-ii) |
 | [0567-permutation-in-string](https://github.com/VarunKumar7357/Leetcode/tree/master/0567-permutation-in-string) |
@@ -158,6 +159,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0036-valid-sudoku](https://github.com/VarunKumar7357/Leetcode/tree/master/0036-valid-sudoku) |
 | [0140-word-break-ii](https://github.com/VarunKumar7357/Leetcode/tree/master/0140-word-break-ii) |
+| [0187-repeated-dna-sequences](https://github.com/VarunKumar7357/Leetcode/tree/master/0187-repeated-dna-sequences) |
 | [0219-contains-duplicate-ii](https://github.com/VarunKumar7357/Leetcode/tree/master/0219-contains-duplicate-ii) |
 | [0347-top-k-frequent-elements](https://github.com/VarunKumar7357/Leetcode/tree/master/0347-top-k-frequent-elements) |
 | [0380-insert-delete-getrandom-o1](https://github.com/VarunKumar7357/Leetcode/tree/master/0380-insert-delete-getrandom-o1) |
@@ -271,6 +273,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0132-palindrome-partitioning-ii](https://github.com/VarunKumar7357/Leetcode/tree/master/0132-palindrome-partitioning-ii) |
 | [0140-word-break-ii](https://github.com/VarunKumar7357/Leetcode/tree/master/0140-word-break-ii) |
 | [0165-compare-version-numbers](https://github.com/VarunKumar7357/Leetcode/tree/master/0165-compare-version-numbers) |
+| [0187-repeated-dna-sequences](https://github.com/VarunKumar7357/Leetcode/tree/master/0187-repeated-dna-sequences) |
 | [0212-word-search-ii](https://github.com/VarunKumar7357/Leetcode/tree/master/0212-word-search-ii) |
 | [0224-basic-calculator](https://github.com/VarunKumar7357/Leetcode/tree/master/0224-basic-calculator) |
 | [0241-different-ways-to-add-parentheses](https://github.com/VarunKumar7357/Leetcode/tree/master/0241-different-ways-to-add-parentheses) |
@@ -431,6 +434,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Z Algorithm
 |  |
 | ------- |
+| [0187-repeated-dna-sequences](https://github.com/VarunKumar7357/Leetcode/tree/master/0187-repeated-dna-sequences) |
 | [0686-repeated-string-match](https://github.com/VarunKumar7357/Leetcode/tree/master/0686-repeated-string-match) |
 ## Knuth–Morris–Pratt Algorithm
 |  |
@@ -439,12 +443,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Boyer–Moore String-Search Algorithm
 |  |
 | ------- |
+| [0187-repeated-dna-sequences](https://github.com/VarunKumar7357/Leetcode/tree/master/0187-repeated-dna-sequences) |
 | [0686-repeated-string-match](https://github.com/VarunKumar7357/Leetcode/tree/master/0686-repeated-string-match) |
 ## Bit Manipulation
 |  |
 | ------- |
 | [0078-subsets](https://github.com/VarunKumar7357/Leetcode/tree/master/0078-subsets) |
 | [0090-subsets-ii](https://github.com/VarunKumar7357/Leetcode/tree/master/0090-subsets-ii) |
+| [0187-repeated-dna-sequences](https://github.com/VarunKumar7357/Leetcode/tree/master/0187-repeated-dna-sequences) |
 | [0231-power-of-two](https://github.com/VarunKumar7357/Leetcode/tree/master/0231-power-of-two) |
 | [0473-matchsticks-to-square](https://github.com/VarunKumar7357/Leetcode/tree/master/0473-matchsticks-to-square) |
 | [0491-non-decreasing-subsequences](https://github.com/VarunKumar7357/Leetcode/tree/master/0491-non-decreasing-subsequences) |
@@ -702,10 +708,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Rolling Hash
 |  |
 | ------- |
+| [0187-repeated-dna-sequences](https://github.com/VarunKumar7357/Leetcode/tree/master/0187-repeated-dna-sequences) |
 | [1461-check-if-a-string-contains-all-binary-codes-of-size-k](https://github.com/VarunKumar7357/Leetcode/tree/master/1461-check-if-a-string-contains-all-binary-codes-of-size-k) |
 ## Hash Function
 |  |
 | ------- |
+| [0187-repeated-dna-sequences](https://github.com/VarunKumar7357/Leetcode/tree/master/0187-repeated-dna-sequences) |
 | [1461-check-if-a-string-contains-all-binary-codes-of-size-k](https://github.com/VarunKumar7357/Leetcode/tree/master/1461-check-if-a-string-contains-all-binary-codes-of-size-k) |
 ## Directed Acyclic Graph
 |  |
