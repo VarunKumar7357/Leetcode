@@ -172,6 +172,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0036-valid-sudoku](https://github.com/VarunKumar7357/Leetcode/tree/master/0036-valid-sudoku) |
 | [0140-word-break-ii](https://github.com/VarunKumar7357/Leetcode/tree/master/0140-word-break-ii) |
 | [0187-repeated-dna-sequences](https://github.com/VarunKumar7357/Leetcode/tree/master/0187-repeated-dna-sequences) |
+| [0205-isomorphic-strings](https://github.com/VarunKumar7357/Leetcode/tree/master/0205-isomorphic-strings) |
 | [0219-contains-duplicate-ii](https://github.com/VarunKumar7357/Leetcode/tree/master/0219-contains-duplicate-ii) |
 | [0347-top-k-frequent-elements](https://github.com/VarunKumar7357/Leetcode/tree/master/0347-top-k-frequent-elements) |
 | [0380-insert-delete-getrandom-o1](https://github.com/VarunKumar7357/Leetcode/tree/master/0380-insert-delete-getrandom-o1) |
@@ -291,6 +292,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0140-word-break-ii](https://github.com/VarunKumar7357/Leetcode/tree/master/0140-word-break-ii) |
 | [0165-compare-version-numbers](https://github.com/VarunKumar7357/Leetcode/tree/master/0165-compare-version-numbers) |
 | [0187-repeated-dna-sequences](https://github.com/VarunKumar7357/Leetcode/tree/master/0187-repeated-dna-sequences) |
+| [0205-isomorphic-strings](https://github.com/VarunKumar7357/Leetcode/tree/master/0205-isomorphic-strings) |
 | [0212-word-search-ii](https://github.com/VarunKumar7357/Leetcode/tree/master/0212-word-search-ii) |
 | [0224-basic-calculator](https://github.com/VarunKumar7357/Leetcode/tree/master/0224-basic-calculator) |
 | [0241-different-ways-to-add-parentheses](https://github.com/VarunKumar7357/Leetcode/tree/master/0241-different-ways-to-add-parentheses) |
