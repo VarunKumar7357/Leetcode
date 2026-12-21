@@ -54,6 +54,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1186-maximum-subarray-sum-with-one-deletion](https://github.com/VarunKumar7357/Leetcode/tree/master/1186-maximum-subarray-sum-with-one-deletion) |
 | [1254-number-of-closed-islands](https://github.com/VarunKumar7357/Leetcode/tree/master/1254-number-of-closed-islands) |
 | [1255-maximum-score-words-formed-by-letters](https://github.com/VarunKumar7357/Leetcode/tree/master/1255-maximum-score-words-formed-by-letters) |
+| [1282-group-the-people-given-the-group-size-they-belong-to](https://github.com/VarunKumar7357/Leetcode/tree/master/1282-group-the-people-given-the-group-size-they-belong-to) |
 | [1475-final-prices-with-a-special-discount-in-a-shop](https://github.com/VarunKumar7357/Leetcode/tree/master/1475-final-prices-with-a-special-discount-in-a-shop) |
 | [1670-design-front-middle-back-queue](https://github.com/VarunKumar7357/Leetcode/tree/master/1670-design-front-middle-back-queue) |
 | [1718-construct-the-lexicographically-largest-valid-sequence](https://github.com/VarunKumar7357/Leetcode/tree/master/1718-construct-the-lexicographically-largest-valid-sequence) |
@@ -138,6 +139,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0452-minimum-number-of-arrows-to-burst-balloons](https://github.com/VarunKumar7357/Leetcode/tree/master/0452-minimum-number-of-arrows-to-burst-balloons) |
 | [0767-reorganize-string](https://github.com/VarunKumar7357/Leetcode/tree/master/0767-reorganize-string) |
 | [0881-boats-to-save-people](https://github.com/VarunKumar7357/Leetcode/tree/master/0881-boats-to-save-people) |
+| [1282-group-the-people-given-the-group-size-they-belong-to](https://github.com/VarunKumar7357/Leetcode/tree/master/1282-group-the-people-given-the-group-size-they-belong-to) |
 | [1328-break-a-palindrome](https://github.com/VarunKumar7357/Leetcode/tree/master/1328-break-a-palindrome) |
 | [1647-minimum-deletions-to-make-character-frequencies-unique](https://github.com/VarunKumar7357/Leetcode/tree/master/1647-minimum-deletions-to-make-character-frequencies-unique) |
 | [2486-append-characters-to-string-to-make-subsequence](https://github.com/VarunKumar7357/Leetcode/tree/master/2486-append-characters-to-string-to-make-subsequence) |
@@ -197,6 +199,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1146-snapshot-array](https://github.com/VarunKumar7357/Leetcode/tree/master/1146-snapshot-array) |
 | [1171-remove-zero-sum-consecutive-nodes-from-linked-list](https://github.com/VarunKumar7357/Leetcode/tree/master/1171-remove-zero-sum-consecutive-nodes-from-linked-list) |
 | [1255-maximum-score-words-formed-by-letters](https://github.com/VarunKumar7357/Leetcode/tree/master/1255-maximum-score-words-formed-by-letters) |
+| [1282-group-the-people-given-the-group-size-they-belong-to](https://github.com/VarunKumar7357/Leetcode/tree/master/1282-group-the-people-given-the-group-size-they-belong-to) |
 | [1347-minimum-number-of-steps-to-make-two-strings-anagram](https://github.com/VarunKumar7357/Leetcode/tree/master/1347-minimum-number-of-steps-to-make-two-strings-anagram) |
 | [1358-number-of-substrings-containing-all-three-characters](https://github.com/VarunKumar7357/Leetcode/tree/master/1358-number-of-substrings-containing-all-three-characters) |
 | [1396-design-underground-system](https://github.com/VarunKumar7357/Leetcode/tree/master/1396-design-underground-system) |
