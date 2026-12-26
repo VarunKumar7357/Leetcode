@@ -54,6 +54,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0996-number-of-squareful-arrays](https://github.com/VarunKumar7357/Leetcode/tree/master/0996-number-of-squareful-arrays) |
 | [1004-max-consecutive-ones-iii](https://github.com/VarunKumar7357/Leetcode/tree/master/1004-max-consecutive-ones-iii) |
 | [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/VarunKumar7357/Leetcode/tree/master/1008-construct-binary-search-tree-from-preorder-traversal) |
+| [1110-delete-nodes-and-return-forest](https://github.com/VarunKumar7357/Leetcode/tree/master/1110-delete-nodes-and-return-forest) |
 | [1146-snapshot-array](https://github.com/VarunKumar7357/Leetcode/tree/master/1146-snapshot-array) |
 | [1186-maximum-subarray-sum-with-one-deletion](https://github.com/VarunKumar7357/Leetcode/tree/master/1186-maximum-subarray-sum-with-one-deletion) |
 | [1248-count-number-of-nice-subarrays](https://github.com/VarunKumar7357/Leetcode/tree/master/1248-count-number-of-nice-subarrays) |
@@ -222,6 +223,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/VarunKumar7357/Leetcode/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
 | [0996-number-of-squareful-arrays](https://github.com/VarunKumar7357/Leetcode/tree/master/0996-number-of-squareful-arrays) |
 | [1079-letter-tile-possibilities](https://github.com/VarunKumar7357/Leetcode/tree/master/1079-letter-tile-possibilities) |
+| [1110-delete-nodes-and-return-forest](https://github.com/VarunKumar7357/Leetcode/tree/master/1110-delete-nodes-and-return-forest) |
 | [1146-snapshot-array](https://github.com/VarunKumar7357/Leetcode/tree/master/1146-snapshot-array) |
 | [1171-remove-zero-sum-consecutive-nodes-from-linked-list](https://github.com/VarunKumar7357/Leetcode/tree/master/1171-remove-zero-sum-consecutive-nodes-from-linked-list) |
 | [1248-count-number-of-nice-subarrays](https://github.com/VarunKumar7357/Leetcode/tree/master/1248-count-number-of-nice-subarrays) |
@@ -741,6 +743,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0968-binary-tree-cameras](https://github.com/VarunKumar7357/Leetcode/tree/master/0968-binary-tree-cameras) |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/VarunKumar7357/Leetcode/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
 | [1028-recover-a-tree-from-preorder-traversal](https://github.com/VarunKumar7357/Leetcode/tree/master/1028-recover-a-tree-from-preorder-traversal) |
+| [1110-delete-nodes-and-return-forest](https://github.com/VarunKumar7357/Leetcode/tree/master/1110-delete-nodes-and-return-forest) |
 | [1254-number-of-closed-islands](https://github.com/VarunKumar7357/Leetcode/tree/master/1254-number-of-closed-islands) |
 | [1372-longest-zigzag-path-in-a-binary-tree](https://github.com/VarunKumar7357/Leetcode/tree/master/1372-longest-zigzag-path-in-a-binary-tree) |
 ## Doubly-Linked List
@@ -780,6 +783,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/VarunKumar7357/Leetcode/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
 | [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/VarunKumar7357/Leetcode/tree/master/1008-construct-binary-search-tree-from-preorder-traversal) |
 | [1028-recover-a-tree-from-preorder-traversal](https://github.com/VarunKumar7357/Leetcode/tree/master/1028-recover-a-tree-from-preorder-traversal) |
+| [1110-delete-nodes-and-return-forest](https://github.com/VarunKumar7357/Leetcode/tree/master/1110-delete-nodes-and-return-forest) |
 | [1372-longest-zigzag-path-in-a-binary-tree](https://github.com/VarunKumar7357/Leetcode/tree/master/1372-longest-zigzag-path-in-a-binary-tree) |
 ## Binary Tree
 |  |
@@ -811,6 +815,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/VarunKumar7357/Leetcode/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
 | [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/VarunKumar7357/Leetcode/tree/master/1008-construct-binary-search-tree-from-preorder-traversal) |
 | [1028-recover-a-tree-from-preorder-traversal](https://github.com/VarunKumar7357/Leetcode/tree/master/1028-recover-a-tree-from-preorder-traversal) |
+| [1110-delete-nodes-and-return-forest](https://github.com/VarunKumar7357/Leetcode/tree/master/1110-delete-nodes-and-return-forest) |
 | [1372-longest-zigzag-path-in-a-binary-tree](https://github.com/VarunKumar7357/Leetcode/tree/master/1372-longest-zigzag-path-in-a-binary-tree) |
 ## Enumeration
 |  |
