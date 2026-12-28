@@ -78,6 +78,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2342-max-sum-of-a-pair-with-equal-sum-of-digits](https://github.com/VarunKumar7357/Leetcode/tree/master/2342-max-sum-of-a-pair-with-equal-sum-of-digits) |
 | [2352-equal-row-and-column-pairs](https://github.com/VarunKumar7357/Leetcode/tree/master/2352-equal-row-and-column-pairs) |
 | [2441-largest-positive-integer-that-exists-with-its-negative](https://github.com/VarunKumar7357/Leetcode/tree/master/2441-largest-positive-integer-that-exists-with-its-negative) |
+| [2458-height-of-binary-tree-after-subtree-removal-queries](https://github.com/VarunKumar7357/Leetcode/tree/master/2458-height-of-binary-tree-after-subtree-removal-queries) |
 | [2554-maximum-number-of-integers-to-choose-from-a-range-i](https://github.com/VarunKumar7357/Leetcode/tree/master/2554-maximum-number-of-integers-to-choose-from-a-range-i) |
 | [2657-find-the-prefix-common-array-of-two-arrays](https://github.com/VarunKumar7357/Leetcode/tree/master/2657-find-the-prefix-common-array-of-two-arrays) |
 ## Two Pointers
@@ -616,6 +617,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/VarunKumar7357/Leetcode/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
 | [0994-rotting-oranges](https://github.com/VarunKumar7357/Leetcode/tree/master/0994-rotting-oranges) |
 | [1254-number-of-closed-islands](https://github.com/VarunKumar7357/Leetcode/tree/master/1254-number-of-closed-islands) |
+| [2458-height-of-binary-tree-after-subtree-removal-queries](https://github.com/VarunKumar7357/Leetcode/tree/master/2458-height-of-binary-tree-after-subtree-removal-queries) |
 ## Knapsack Problem
 |  |
 | ------- |
@@ -759,6 +761,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1372-longest-zigzag-path-in-a-binary-tree](https://github.com/VarunKumar7357/Leetcode/tree/master/1372-longest-zigzag-path-in-a-binary-tree) |
 | [1373-maximum-sum-bst-in-binary-tree](https://github.com/VarunKumar7357/Leetcode/tree/master/1373-maximum-sum-bst-in-binary-tree) |
 | [1382-balance-a-binary-search-tree](https://github.com/VarunKumar7357/Leetcode/tree/master/1382-balance-a-binary-search-tree) |
+| [2458-height-of-binary-tree-after-subtree-removal-queries](https://github.com/VarunKumar7357/Leetcode/tree/master/2458-height-of-binary-tree-after-subtree-removal-queries) |
 ## Doubly-Linked List
 |  |
 | ------- |
@@ -806,6 +809,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1372-longest-zigzag-path-in-a-binary-tree](https://github.com/VarunKumar7357/Leetcode/tree/master/1372-longest-zigzag-path-in-a-binary-tree) |
 | [1373-maximum-sum-bst-in-binary-tree](https://github.com/VarunKumar7357/Leetcode/tree/master/1373-maximum-sum-bst-in-binary-tree) |
 | [1382-balance-a-binary-search-tree](https://github.com/VarunKumar7357/Leetcode/tree/master/1382-balance-a-binary-search-tree) |
+| [2458-height-of-binary-tree-after-subtree-removal-queries](https://github.com/VarunKumar7357/Leetcode/tree/master/2458-height-of-binary-tree-after-subtree-removal-queries) |
 ## Binary Tree
 |  |
 | ------- |
@@ -846,6 +850,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1372-longest-zigzag-path-in-a-binary-tree](https://github.com/VarunKumar7357/Leetcode/tree/master/1372-longest-zigzag-path-in-a-binary-tree) |
 | [1373-maximum-sum-bst-in-binary-tree](https://github.com/VarunKumar7357/Leetcode/tree/master/1373-maximum-sum-bst-in-binary-tree) |
 | [1382-balance-a-binary-search-tree](https://github.com/VarunKumar7357/Leetcode/tree/master/1382-balance-a-binary-search-tree) |
+| [2458-height-of-binary-tree-after-subtree-removal-queries](https://github.com/VarunKumar7357/Leetcode/tree/master/2458-height-of-binary-tree-after-subtree-removal-queries) |
 ## Enumeration
 |  |
 | ------- |
