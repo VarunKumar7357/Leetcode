@@ -45,6 +45,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0698-partition-to-k-equal-sum-subsets](https://github.com/VarunKumar7357/Leetcode/tree/master/0698-partition-to-k-equal-sum-subsets) |
 | [0720-longest-word-in-dictionary](https://github.com/VarunKumar7357/Leetcode/tree/master/0720-longest-word-in-dictionary) |
 | [0724-find-pivot-index](https://github.com/VarunKumar7357/Leetcode/tree/master/0724-find-pivot-index) |
+| [0745-prefix-and-suffix-search](https://github.com/VarunKumar7357/Leetcode/tree/master/0745-prefix-and-suffix-search) |
 | [0746-min-cost-climbing-stairs](https://github.com/VarunKumar7357/Leetcode/tree/master/0746-min-cost-climbing-stairs) |
 | [0881-boats-to-save-people](https://github.com/VarunKumar7357/Leetcode/tree/master/0881-boats-to-save-people) |
 | [0889-construct-binary-tree-from-preorder-and-postorder-traversal](https://github.com/VarunKumar7357/Leetcode/tree/master/0889-construct-binary-tree-from-preorder-and-postorder-traversal) |
@@ -225,6 +226,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0677-map-sum-pairs](https://github.com/VarunKumar7357/Leetcode/tree/master/0677-map-sum-pairs) |
 | [0720-longest-word-in-dictionary](https://github.com/VarunKumar7357/Leetcode/tree/master/0720-longest-word-in-dictionary) |
 | [0726-number-of-atoms](https://github.com/VarunKumar7357/Leetcode/tree/master/0726-number-of-atoms) |
+| [0745-prefix-and-suffix-search](https://github.com/VarunKumar7357/Leetcode/tree/master/0745-prefix-and-suffix-search) |
 | [0767-reorganize-string](https://github.com/VarunKumar7357/Leetcode/tree/master/0767-reorganize-string) |
 | [0791-custom-sort-string](https://github.com/VarunKumar7357/Leetcode/tree/master/0791-custom-sort-string) |
 | [0863-all-nodes-distance-k-in-binary-tree](https://github.com/VarunKumar7357/Leetcode/tree/master/0863-all-nodes-distance-k-in-binary-tree) |
@@ -378,6 +380,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0686-repeated-string-match](https://github.com/VarunKumar7357/Leetcode/tree/master/0686-repeated-string-match) |
 | [0720-longest-word-in-dictionary](https://github.com/VarunKumar7357/Leetcode/tree/master/0720-longest-word-in-dictionary) |
 | [0726-number-of-atoms](https://github.com/VarunKumar7357/Leetcode/tree/master/0726-number-of-atoms) |
+| [0745-prefix-and-suffix-search](https://github.com/VarunKumar7357/Leetcode/tree/master/0745-prefix-and-suffix-search) |
 | [0767-reorganize-string](https://github.com/VarunKumar7357/Leetcode/tree/master/0767-reorganize-string) |
 | [0784-letter-case-permutation](https://github.com/VarunKumar7357/Leetcode/tree/master/0784-letter-case-permutation) |
 | [0791-custom-sort-string](https://github.com/VarunKumar7357/Leetcode/tree/master/0791-custom-sort-string) |
@@ -455,6 +458,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0622-design-circular-queue](https://github.com/VarunKumar7357/Leetcode/tree/master/0622-design-circular-queue) |
 | [0641-design-circular-deque](https://github.com/VarunKumar7357/Leetcode/tree/master/0641-design-circular-deque) |
 | [0677-map-sum-pairs](https://github.com/VarunKumar7357/Leetcode/tree/master/0677-map-sum-pairs) |
+| [0745-prefix-and-suffix-search](https://github.com/VarunKumar7357/Leetcode/tree/master/0745-prefix-and-suffix-search) |
 | [0895-maximum-frequency-stack](https://github.com/VarunKumar7357/Leetcode/tree/master/0895-maximum-frequency-stack) |
 | [0933-number-of-recent-calls](https://github.com/VarunKumar7357/Leetcode/tree/master/0933-number-of-recent-calls) |
 | [0981-time-based-key-value-store](https://github.com/VarunKumar7357/Leetcode/tree/master/0981-time-based-key-value-store) |
@@ -916,6 +920,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0212-word-search-ii](https://github.com/VarunKumar7357/Leetcode/tree/master/0212-word-search-ii) |
 | [0677-map-sum-pairs](https://github.com/VarunKumar7357/Leetcode/tree/master/0677-map-sum-pairs) |
 | [0720-longest-word-in-dictionary](https://github.com/VarunKumar7357/Leetcode/tree/master/0720-longest-word-in-dictionary) |
+| [0745-prefix-and-suffix-search](https://github.com/VarunKumar7357/Leetcode/tree/master/0745-prefix-and-suffix-search) |
 ## Hamiltonian Path
 |  |
 | ------- |
