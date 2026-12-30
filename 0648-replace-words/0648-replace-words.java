@@ -1,34 +1,53 @@
 class Solution {
+    private class TrieNode{
+        TrieNode[] children = new TrieNode[26];
+        String word;
+    }
+
+    private final TrieNode root= new TrieNode();
+
     public String replaceWords(List<String> dictionary, String sentence) {
-        StringBuilder sb= new StringBuilder();
-        
-        String[] sen= sentence.split(" ");
-        int min=Integer.MAX_VALUE;
-        HashSet<String> set= new HashSet<>(dictionary);
-        for(String s: set){
-           if(s.length()<min){
-              min= s.length();
-           }
+        for(String word: dictionary){
+            insert(word);
         }
+
+        String[] sen= sentence.split(" ");
+        StringBuilder sb= new StringBuilder();
 
         for(String str: sen){
-            if(str.length() >= min){
-            for(int i=min;i<= str.length();i++){
-                  if(set.contains(str.substring(0,i))){
-                     sb.append(str.substring(0,i)).append(" ");
-                     break;
-                  }
-                  else if(i==str.length()){
-                      sb.append(str).append(" ");
-                  }
-            }
-            }
-            else{
-                sb.append(str).append(" ");
-            }
+           String s= find(str);
+           sb.append(s).append(" ");
         }
         sb.setLength(sb.length()-1);
-
         return sb.toString();
+    }
+
+    public String find(String s){
+        TrieNode cur= root;
+
+        for(char ch: s.toCharArray()){
+            if(cur.word !=null){
+                return cur.word;
+            }
+            int a= ch-'a';
+            if(cur.children[a]==null){
+                return s;
+            }
+            cur=cur.children[a];
+        }
+        return cur.word !=null? cur.word: s;
+    }
+
+    public void insert(String word){
+        TrieNode cur=root;
+
+        for(char ch: word.toCharArray()){
+              int a= ch-'a';
+              if(cur.children[a]==null){
+                  cur.children[a]=new TrieNode();
+              }
+              cur=cur.children[a];
+        }
+        cur.word=word;
     }
 }
