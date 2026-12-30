@@ -40,6 +40,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0532-k-diff-pairs-in-an-array](https://github.com/VarunKumar7357/Leetcode/tree/master/0532-k-diff-pairs-in-an-array) |
 | [0622-design-circular-queue](https://github.com/VarunKumar7357/Leetcode/tree/master/0622-design-circular-queue) |
 | [0641-design-circular-deque](https://github.com/VarunKumar7357/Leetcode/tree/master/0641-design-circular-deque) |
+| [0648-replace-words](https://github.com/VarunKumar7357/Leetcode/tree/master/0648-replace-words) |
 | [0654-maximum-binary-tree](https://github.com/VarunKumar7357/Leetcode/tree/master/0654-maximum-binary-tree) |
 | [0682-baseball-game](https://github.com/VarunKumar7357/Leetcode/tree/master/0682-baseball-game) |
 | [0698-partition-to-k-equal-sum-subsets](https://github.com/VarunKumar7357/Leetcode/tree/master/0698-partition-to-k-equal-sum-subsets) |
@@ -224,6 +225,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0523-continuous-subarray-sum](https://github.com/VarunKumar7357/Leetcode/tree/master/0523-continuous-subarray-sum) |
 | [0532-k-diff-pairs-in-an-array](https://github.com/VarunKumar7357/Leetcode/tree/master/0532-k-diff-pairs-in-an-array) |
 | [0567-permutation-in-string](https://github.com/VarunKumar7357/Leetcode/tree/master/0567-permutation-in-string) |
+| [0648-replace-words](https://github.com/VarunKumar7357/Leetcode/tree/master/0648-replace-words) |
 | [0652-find-duplicate-subtrees](https://github.com/VarunKumar7357/Leetcode/tree/master/0652-find-duplicate-subtrees) |
 | [0677-map-sum-pairs](https://github.com/VarunKumar7357/Leetcode/tree/master/0677-map-sum-pairs) |
 | [0720-longest-word-in-dictionary](https://github.com/VarunKumar7357/Leetcode/tree/master/0720-longest-word-in-dictionary) |
@@ -378,6 +380,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0451-sort-characters-by-frequency](https://github.com/VarunKumar7357/Leetcode/tree/master/0451-sort-characters-by-frequency) |
 | [0468-validate-ip-address](https://github.com/VarunKumar7357/Leetcode/tree/master/0468-validate-ip-address) |
 | [0567-permutation-in-string](https://github.com/VarunKumar7357/Leetcode/tree/master/0567-permutation-in-string) |
+| [0648-replace-words](https://github.com/VarunKumar7357/Leetcode/tree/master/0648-replace-words) |
 | [0677-map-sum-pairs](https://github.com/VarunKumar7357/Leetcode/tree/master/0677-map-sum-pairs) |
 | [0686-repeated-string-match](https://github.com/VarunKumar7357/Leetcode/tree/master/0686-repeated-string-match) |
 | [0720-longest-word-in-dictionary](https://github.com/VarunKumar7357/Leetcode/tree/master/0720-longest-word-in-dictionary) |
@@ -924,6 +927,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0140-word-break-ii](https://github.com/VarunKumar7357/Leetcode/tree/master/0140-word-break-ii) |
 | [0208-implement-trie-prefix-tree](https://github.com/VarunKumar7357/Leetcode/tree/master/0208-implement-trie-prefix-tree) |
 | [0212-word-search-ii](https://github.com/VarunKumar7357/Leetcode/tree/master/0212-word-search-ii) |
+| [0648-replace-words](https://github.com/VarunKumar7357/Leetcode/tree/master/0648-replace-words) |
 | [0677-map-sum-pairs](https://github.com/VarunKumar7357/Leetcode/tree/master/0677-map-sum-pairs) |
 | [0720-longest-word-in-dictionary](https://github.com/VarunKumar7357/Leetcode/tree/master/0720-longest-word-in-dictionary) |
 | [0745-prefix-and-suffix-search](https://github.com/VarunKumar7357/Leetcode/tree/master/0745-prefix-and-suffix-search) |
