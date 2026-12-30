@@ -61,6 +61,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0996-number-of-squareful-arrays](https://github.com/VarunKumar7357/Leetcode/tree/master/0996-number-of-squareful-arrays) |
 | [1004-max-consecutive-ones-iii](https://github.com/VarunKumar7357/Leetcode/tree/master/1004-max-consecutive-ones-iii) |
 | [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/VarunKumar7357/Leetcode/tree/master/1008-construct-binary-search-tree-from-preorder-traversal) |
+| [1032-stream-of-characters](https://github.com/VarunKumar7357/Leetcode/tree/master/1032-stream-of-characters) |
 | [1110-delete-nodes-and-return-forest](https://github.com/VarunKumar7357/Leetcode/tree/master/1110-delete-nodes-and-return-forest) |
 | [1146-snapshot-array](https://github.com/VarunKumar7357/Leetcode/tree/master/1146-snapshot-array) |
 | [1186-maximum-subarray-sum-with-one-deletion](https://github.com/VarunKumar7357/Leetcode/tree/master/1186-maximum-subarray-sum-with-one-deletion) |
@@ -397,6 +398,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0981-time-based-key-value-store](https://github.com/VarunKumar7357/Leetcode/tree/master/0981-time-based-key-value-store) |
 | [1021-remove-outermost-parentheses](https://github.com/VarunKumar7357/Leetcode/tree/master/1021-remove-outermost-parentheses) |
 | [1028-recover-a-tree-from-preorder-traversal](https://github.com/VarunKumar7357/Leetcode/tree/master/1028-recover-a-tree-from-preorder-traversal) |
+| [1032-stream-of-characters](https://github.com/VarunKumar7357/Leetcode/tree/master/1032-stream-of-characters) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/VarunKumar7357/Leetcode/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 | [1079-letter-tile-possibilities](https://github.com/VarunKumar7357/Leetcode/tree/master/1079-letter-tile-possibilities) |
 | [1106-parsing-a-boolean-expression](https://github.com/VarunKumar7357/Leetcode/tree/master/1106-parsing-a-boolean-expression) |
@@ -474,6 +476,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0895-maximum-frequency-stack](https://github.com/VarunKumar7357/Leetcode/tree/master/0895-maximum-frequency-stack) |
 | [0933-number-of-recent-calls](https://github.com/VarunKumar7357/Leetcode/tree/master/0933-number-of-recent-calls) |
 | [0981-time-based-key-value-store](https://github.com/VarunKumar7357/Leetcode/tree/master/0981-time-based-key-value-store) |
+| [1032-stream-of-characters](https://github.com/VarunKumar7357/Leetcode/tree/master/1032-stream-of-characters) |
 | [1146-snapshot-array](https://github.com/VarunKumar7357/Leetcode/tree/master/1146-snapshot-array) |
 | [1396-design-underground-system](https://github.com/VarunKumar7357/Leetcode/tree/master/1396-design-underground-system) |
 | [1670-design-front-middle-back-queue](https://github.com/VarunKumar7357/Leetcode/tree/master/1670-design-front-middle-back-queue) |
@@ -936,6 +939,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0677-map-sum-pairs](https://github.com/VarunKumar7357/Leetcode/tree/master/0677-map-sum-pairs) |
 | [0720-longest-word-in-dictionary](https://github.com/VarunKumar7357/Leetcode/tree/master/0720-longest-word-in-dictionary) |
 | [0745-prefix-and-suffix-search](https://github.com/VarunKumar7357/Leetcode/tree/master/0745-prefix-and-suffix-search) |
+| [1032-stream-of-characters](https://github.com/VarunKumar7357/Leetcode/tree/master/1032-stream-of-characters) |
 | [1268-search-suggestions-system](https://github.com/VarunKumar7357/Leetcode/tree/master/1268-search-suggestions-system) |
 ## Hamiltonian Path
 |  |
@@ -958,6 +962,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0933-number-of-recent-calls](https://github.com/VarunKumar7357/Leetcode/tree/master/0933-number-of-recent-calls) |
+| [1032-stream-of-characters](https://github.com/VarunKumar7357/Leetcode/tree/master/1032-stream-of-characters) |
 | [1670-design-front-middle-back-queue](https://github.com/VarunKumar7357/Leetcode/tree/master/1670-design-front-middle-back-queue) |
 | [2013-detect-squares](https://github.com/VarunKumar7357/Leetcode/tree/master/2013-detect-squares) |
 ## Range Minimum/Maximum Query
@@ -1039,4 +1044,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0654-maximum-binary-tree](https://github.com/VarunKumar7357/Leetcode/tree/master/0654-maximum-binary-tree) |
+## Aho–Corasick Algorithm
+|  |
+| ------- |
+| [1032-stream-of-characters](https://github.com/VarunKumar7357/Leetcode/tree/master/1032-stream-of-characters) |
 <!---LeetCode Topics End-->
